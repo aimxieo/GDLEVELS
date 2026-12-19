@@ -75,7 +75,8 @@ export default function handler(req, res) {
     "MikuMikuMikuMiku",
     "Forbidden",
     "Lethal Lava Land",
-    "Saul Goodman"
+    "Saul Goodman",
+    "Penumbral"
   ];
 
   const creators = [
